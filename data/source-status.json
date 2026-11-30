@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T23:14:53.976765Z",
+  "generated_at": "2026-11-30T04:21:43.190146Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 253,
-      "duration_ms": 3282,
+      "item_count": 248,
+      "duration_ms": 4089,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 88,
+      "duration_ms": 95,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 21,
-      "duration_ms": 224,
+      "duration_ms": 61,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 444,
+      "duration_ms": 476,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 285,
+      "duration_ms": 299,
       "error": null
     },
     {
@@ -54,31 +54,31 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 519,
+      "duration_ms": 547,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3015,
-      "duration_ms": 1150,
+      "item_count": 3045,
+      "duration_ms": 1616,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 65,
-      "duration_ms": 486,
+      "item_count": 70,
+      "duration_ms": 439,
       "error": null
     },
     {
       "site_id": "aihubtoday",
       "site_name": "AI HubToday",
       "ok": true,
-      "item_count": 6,
-      "duration_ms": 150,
+      "item_count": 7,
+      "duration_ms": 166,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 2118,
+      "duration_ms": 1210,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 126,
-      "duration_ms": 1499,
+      "duration_ms": 1465,
       "error": null
     }
   ],
@@ -103,9 +103,9 @@
     "iris"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 4665,
-  "items_before_topic_filter": 3181,
-  "items_in_24h": 198,
+  "fetched_raw_items": 4696,
+  "items_before_topic_filter": 3200,
+  "items_in_24h": 200,
   "rss_opml": {
     "enabled": false,
     "path": null,
