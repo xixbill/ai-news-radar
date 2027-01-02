@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T22:36:41.274129Z",
+  "generated_at": "2027-01-02T02:59:53.051557Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 214,
-      "duration_ms": 2908,
+      "item_count": 208,
+      "duration_ms": 2415,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 116,
+      "duration_ms": 131,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 32,
-      "duration_ms": 113,
+      "duration_ms": 46,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 362,
+      "duration_ms": 569,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 283,
+      "duration_ms": 428,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 180631,
+      "duration_ms": 180689,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -54,23 +54,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 701,
+      "duration_ms": 567,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 2806,
-      "duration_ms": 1144,
+      "item_count": 2920,
+      "duration_ms": 970,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 64,
-      "duration_ms": 487,
+      "item_count": 69,
+      "duration_ms": 1819,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 7,
-      "duration_ms": 126,
+      "duration_ms": 86,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1495,
+      "duration_ms": 2020,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 125,
-      "duration_ms": 1475,
+      "duration_ms": 1703,
       "error": null
     }
   ],
@@ -103,9 +103,9 @@
     "iris"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 4437,
-  "items_before_topic_filter": 3424,
-  "items_in_24h": 282,
+  "fetched_raw_items": 4550,
+  "items_before_topic_filter": 3460,
+  "items_in_24h": 284,
   "rss_opml": {
     "enabled": false,
     "path": null,
